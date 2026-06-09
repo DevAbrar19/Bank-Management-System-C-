@@ -1,0 +1,10 @@
+Account holder name - Ajwad
+Password - 12345
+Date of birth - 10-10-2000
+Balance - 1000.00
+
+Account holder name - Abrar
+Password - 1234
+Date of birth - 10-02-2000
+Balance - 108963.00
+

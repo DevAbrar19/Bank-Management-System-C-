@@ -1,0 +1,24 @@
+Account holder name - Ajwad
+Deposit - 1000.00
+Withdraw - 0.00
+Time - Thu Aug 21 21:56:33 2025
+
+
+Account holder name - Abrar
+Deposit - 10000.00
+Withdraw - 0.00
+Time - Fri Apr  3 00:49:16 2026
+
+
+Account holder name - Abrar
+Deposit - 100202.00
+Withdraw - 0.00
+Time - Fri Apr  3 00:49:18 2026
+
+
+Account holder name - Abrar
+Deposit - 0.00
+Withdraw - 1239.00
+Time - Fri Apr  3 00:49:20 2026
+
+
